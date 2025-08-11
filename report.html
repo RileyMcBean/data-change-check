@@ -1,0 +1,78 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Data Diff Report</title>
+        <style>
+            body { font-family: sans-serif; margin: 2em; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            .summary { border: 1px solid #ccc; padding: 1em; margin-bottom: 1em; background-color: #f9f9f9; }
+            .summary p { margin: 0.5em 0; }
+            .diff-added { background-color: #e6ffed; }
+            .diff-removed { background-color: #ffebe9; }
+            .diff-changed { background-color: #fff3cd; }
+            .diff-changed .before { text-decoration: line-through; color: #999; }
+            .diff-changed .after { color: #000; font-weight: bold; }
+        </style>
+    </head>
+    <body>
+        <h1>Data Diff Report</h1>
+        <div class="summary">
+            <h2>Summary</h2>
+            <p><strong>Row Count Change:</strong> 0</p>
+            <p><strong>Added Columns:</strong> new_status</p>
+            <p><strong>Removed Columns:</strong> status</p>
+        </div>
+
+        <h2>Changed Rows</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Change Type</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                    
+                        <tr class="diff-changed">
+                            <td>1</td>
+                            <td>Modified</td>
+                            <td>
+                                <ul>
+                                
+                                    <li>
+                                        <strong>value:</strong>
+                                        <span class="before">10.0</span> &rarr; <span class="after">15.0</span>
+                                    </li>
+                                
+                                </ul>
+                            </td>
+                        </tr>
+                    
+                
+                    
+                        <tr class="diff-removed">
+                            <td>3</td>
+                            <td>Removed</td>
+                            <td>Row removed.</td>
+                        </tr>
+                    
+                
+                    
+                        <tr class="diff-added">
+                            <td>5</td>
+                            <td>Added</td>
+                            <td>New row added.</td>
+                        </tr>
+                    
+                
+            </tbody>
+        </table>
+    </body>
+    </html>
+    
