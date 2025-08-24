@@ -1,4 +1,4 @@
-# Data Diff CI
+# Data Diff 
 
 A simple Python tool to compare two datasets (CSV files) and generate an HTML report showing:
 - Row count changes
